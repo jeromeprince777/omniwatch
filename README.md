@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="./assets/omniwatch-banner.svg" alt="OmniWatch Animated Banner" width="100%" />
+</div>
+
+<div align="center">
 
 # 🛡️ OmniWatch (HNX26EPS05)
 ### Autonomous Multi-Stream Video Intelligence with Conversational Query
@@ -11,7 +15,7 @@
 [![OpenCLIP](https://img.shields.io/badge/Vision--Language-OpenCLIP_ViT--L--14-7928CA?style=for-the-badge&logoColor=white)](https://github.com/mlfoundations/open_clip)
 [![FAISS](https://img.shields.io/badge/Vector_Index-FAISS_FlatIP-0052CC?style=for-the-badge&logoColor=white)](https://github.com/facebookresearch/faiss)
 [![Storage](https://img.shields.io/badge/Database-SQLite_WAL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://sqlite.org)
-[![AirGapped](https://img.shields.io/badge/Privacy-100%25_On--Prem_Air--Gapped-00C853?style=for-the-badge)](https://github.com/jeromeprince777/omniwatch_HNX26EPS05-Multi-Stream-Video-Intelligence-with-Conversational-Query-)
+[![AirGapped](https://img.shields.io/badge/Privacy-100%25_On--Prem_Air--Gapped-00C853?style=for-the-badge)](https://github.com/jeromeprince777/omniwatch)
 
 <p align="center">
   <b>Sub-15ms Natural Language Surveillance Search</b> • 
